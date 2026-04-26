@@ -53,11 +53,16 @@ const ProfileCard = () => {
         </div>
 
         {/* Button — hover effect and smooth transition */}
-        <button className="w-full bg-indigo-500 
-          hover:bg-indigo-600 text-white font-semibold 
-          py-2 px-4 rounded-xl transition duration-300 
-          ease-in-out">
-          Connect with me
+        <button
+        onClick={() => window.open(
+            'https://linkedin.com/in/dennis-opiyo-8725b8146',
+            '_blank'
+        )}
+        className="w-full bg-indigo-500 
+        hover:bg-indigo-600 text-white font-semibold 
+        py-2 px-4 rounded-xl transition duration-300 
+        ease-in-out cursor-pointer">
+        Connect with me
         </button>
 
       </div>
