@@ -473,7 +473,14 @@ Add all three @tailwind directives to index.css:
 @tailwind components;
 @tailwind utilities;
 ```
+### Error 3 — git push fails with "src refspec main 
+does not match any"
 
+Cause: Local branch is named master but push 
+command used main
+
+Fix: Use git push -u origin master instead of 
+git push -u origin main
 ---
 
 ## 8. References
